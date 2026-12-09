@@ -1,4 +1,4 @@
-package oopClass;
+// package oopClass;
 
 public class classANDObj {
     int x=5;
