@@ -1,5 +1,3 @@
-package Method;
-
 public class MethodCall {
 
     static  void mymethod(String fname){
