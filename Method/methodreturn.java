@@ -1,5 +1,3 @@
-package Method;
-
 public class methodreturn {
 
     static int mymethod(int x, int y){
