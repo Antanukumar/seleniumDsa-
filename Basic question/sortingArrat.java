@@ -1,5 +1,3 @@
-import java.util.Arrays;
-
 class sortingArrat {
 
     // length of an array

@@ -1,6 +1,6 @@
 public class primate {
 
-    static void primate(int n) {
+    static void printPrimate(int n) {
 
         for (int i = 0; i < n; i++) {
 
@@ -22,6 +22,6 @@ public class primate {
 
         int n = 11;
 
-        primate(n);
+        printPrimate(n);
     }
 }
