@@ -1,4 +1,4 @@
-package ArrayQuestion;
+// package ArrayQuestion;
 
 public class avergaearr {
 

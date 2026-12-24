@@ -1,4 +1,4 @@
-package ArrayQuestion;
+// package ArrayQuestion;
 
 public class gird10{
 public static void main(String[] args) {
